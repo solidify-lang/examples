@@ -15,7 +15,7 @@ export func main() -> int {
 
 ## Build one
 
-The compiler lives in the [main repository](https://github.com/solidify-lang/solidify). Clone it, install the toolchain once, then point the build at this repository:
+The compiler lives in the [main repository](https://github.com/solidify-lang/solidify). From the directory that contains this `examples` folder, clone the compiler, install the toolchain once, then point the build at this repository:
 
 ```powershell
 git clone https://github.com/solidify-lang/solidify
